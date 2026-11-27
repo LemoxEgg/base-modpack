@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "0e45e8c4d0aa7c51e594468270b82789398fd69a13dfff44fe9f437819436212"
+hash = "9bd274068b4702ef9cb866bbfd7868f750ca0893853c3e7ac33234d46f6f2ce6"
 metafile = true
 
 [[files]]
@@ -27,10 +27,10 @@ metafile = true
 
 [[files]]
 file = "mods/skinrestorer.pw.toml"
-hash = "73ae5cacf3859bf66cd9e4c97fdc24a47a880c98397e9cb57f601f989bc4d0ce"
+hash = "60f3052d114d39d5719863715d3bb1d84a78df29b10410c41e44569ed6d462c8"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e243aee66d3bce50082e7d61936f535688002ea81d021d0808fd6cdd40b6bd66"
+hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
 metafile = true
