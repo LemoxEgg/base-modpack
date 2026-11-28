@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/plasmo-voice.pw.toml"
-hash = "537a7cd9ab1c1de8f457253d4ec644f4f1e458ac1950b8200f0785bc56eebfed"
+hash = "cf805c74200c69bed7f0db4935b0ea09d953232110c3e93af6ef4de657b434f0"
 metafile = true
 
 [[files]]

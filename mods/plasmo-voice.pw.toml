@@ -1,13 +1,13 @@
 name = "Plasmo Voice"
-filename = "plasmovoice-fabric-1.20.1-2.1.17.jar"
+filename = "plasmovoice-fabric-1.21.11-2.2.0-beta.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/rFDDAPes/plasmovoice-fabric-1.20.1-2.1.17.jar"
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/s7pMF1Vf/plasmovoice-fabric-1.21.11-2.2.0-beta.4.jar"
 hash-format = "sha512"
-hash = "33e8768c1997291539e6cc10b4ab7d7b4169680559956e9d9f9aa30e18c09150ac2e2f3e19a9c170e3302e1fd702650c1ee0a89938155c16853a78e90ad79ad2"
+hash = "9cbe2efc225d25cfda68eedda5c7844ae92c1ec81550a1f0edd053c2868380807e9e001dbd99dbb7198f5a9377f6fb8f10b69453f193f7b7798abe0e32b86b3e"
 
 [update]
 [update.modrinth]
 mod-id = "1bZhdhsH"
-version = "rFDDAPes"
+version = "s7pMF1Vf"
