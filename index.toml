@@ -26,11 +26,6 @@ hash = "54d730390867027aa0d4de585d8245377b91e96395e3fef755c4127003b92a3b"
 metafile = true
 
 [[files]]
-file = "mods/plasmo-voice.pw.toml"
-hash = "cf805c74200c69bed7f0db4935b0ea09d953232110c3e93af6ef4de657b434f0"
-metafile = true
-
-[[files]]
 file = "mods/skinrestorer.pw.toml"
 hash = "60f3052d114d39d5719863715d3bb1d84a78df29b10410c41e44569ed6d462c8"
 metafile = true
